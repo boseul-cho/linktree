@@ -1,6 +1,22 @@
 {
   "products": [
     {
+      "number": 34,
+      "title": "키디키디 BLACK 11",
+      "href": "https://kidi.eland.kr/5l1qkyw",
+      "image": "https://item.elandrs.com/r/image/item/2025-04-02/165ff89b-7b0e-43b3-8fbe-67d7e6b02918.png",
+      "alt": "키디키디 BLACK 11",
+      "note": "아이템을 더 알뜰하게 만나는 쇼핑 혜택"
+    },
+    {
+      "number": 33,
+      "title": "우리 아이 첫 소고기 설명서 PDF",
+      "href": "https://drive.google.com/file/d/16lTDnLGH_HcygeR2QPKf4s1VYLPJ38M0/view",
+      "image": "images/first-beef-guide-cover.png",
+      "alt": "우리 아이 첫 소고기 설명서",
+      "note": "첫 소고기를 시작할 때 알아두면 좋은 이야기"
+    },
+    {
       "number": 32,
       "title": "화이트 크리스마스 플랜트 오브제",
       "href": "https://ozip.me/gjvbGBC?af",
